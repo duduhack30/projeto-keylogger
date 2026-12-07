@@ -1,0 +1,16 @@
+# Ambiente virtual python
+.venv/
+venv
+
+# Cache e arquivos compilados
+_pycache_/
+* .py{cod}
+
+# configurações locais e segredos
+.env
+.env.*
+
+# logs e arquivos temporários
+*.log 
+*.tmp
+
